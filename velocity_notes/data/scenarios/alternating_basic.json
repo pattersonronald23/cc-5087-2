@@ -1,0 +1,12 @@
+{
+  "name": "轻重交替·基础",
+  "bpm": 120,
+  "lead_in_beats": 4,
+  "pattern": ["soft", "loud"],
+  "repeats": 8,
+  "targets": {"soft": 0.3, "loud": 0.85},
+  "timing_window": 0.15,
+  "velocity_tolerance": 0.2,
+  "mapping": "hard",
+  "pad": {"name": "pad_A", "sensitivity": 1.0, "top_tier_missing": false, "volume": 0.8}
+}

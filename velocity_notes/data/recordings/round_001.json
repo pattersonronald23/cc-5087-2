@@ -1,0 +1,22 @@
+{
+  "scenario": "alternating_basic",
+  "description": "一轮已记录的敲击输入（时间 + 强度），在健康鼓垫上采集；供独立检验重算力度误差散点。",
+  "hits": [
+    {"index": 0,  "time": 2.01, "strength": 0.30},
+    {"index": 1,  "time": 2.48, "strength": 0.85},
+    {"index": 2,  "time": 3.03, "strength": 0.32},
+    {"index": 3,  "time": 3.50, "strength": 0.88},
+    {"index": 4,  "time": 3.96, "strength": 0.62},
+    {"index": 5,  "time": 4.55, "strength": 0.82},
+    {"index": 6,  "time": 5.02, "strength": 0.28},
+    {"index": 7,  "time": 5.49, "strength": 0.90},
+    {"index": 8,  "time": 6.04, "strength": 0.35},
+    {"index": 9,  "time": 6.47, "strength": 0.45},
+    {"index": 10, "time": 7.00, "strength": 0.30},
+    {"index": 11, "time": 7.51, "strength": 0.85},
+    {"index": 12, "time": 7.98, "strength": 0.31},
+    {"index": 13, "time": 8.53, "strength": 0.86},
+    {"index": 14, "time": 8.99, "strength": 0.29},
+    {"index": 15, "time": 9.52, "strength": 0.84}
+  ]
+}
