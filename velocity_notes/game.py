@@ -32,6 +32,9 @@ class Game:
         self.velocity_score = 0  # 动态得分：只数力度正确的击打
         self._judged: set[int] = set()
         self._misses: set[int] = set()
+        # 校准衔接状态：active | selected:<scheme> | undecided | manual
+        self.calibration_status = "manual"
+        self.calibration_reason = ""
 
     @property
     def misses(self) -> frozenset[int]:
@@ -52,6 +55,16 @@ class Game:
     def retry(self):
         self.__init__(self.chart, self.pad, self.mapping)
         self.state = "running"
+
+    def swap_device(self, pad, mapping, *, status: str = "active", reason: str = ""):
+        """演奏途中切换设备/曲线：保留本轮已判结果与两项得分，只替换后续判定路径。
+
+        切换前后的结果都留在 results/scatter 中，可在同一张散点上做前后差别对照。
+        """
+        self.pad = pad
+        self.mapping = mapping
+        self.calibration_status = status
+        self.calibration_reason = reason
 
     def strike(self, strength: float, now: float) -> HitResult | None:
         """一次敲击：strength 为物理强度 0..1，now 为当前游戏时间。"""
@@ -87,15 +100,21 @@ class Game:
             self.state = "finished"
 
     def scatter(self) -> list[ScatterPoint]:
-        """本轮的力度误差散点。"""
-        targets = {n.index: n.target for n in self.chart.notes}
+        """本轮的力度误差散点（每个点可回指谱面拍位）。"""
+        notes = {n.index: n for n in self.chart.notes}
         return [
             ScatterPoint(
                 r.note_index,
-                targets[r.note_index],
+                notes[r.note_index].target,
                 r.calibrated,
                 r.velocity_error,
                 r.timing_error,
+                note_time=notes[r.note_index].time,
+                beat=self.chart.beat_slot(notes[r.note_index]),
+                pattern_step=self.chart.pattern_step(notes[r.note_index]),
+                accent=notes[r.note_index].accent,
+                timing_ok=r.timing_ok,
+                velocity_ok=r.velocity_ok,
             )
             for r in self.results
         ]

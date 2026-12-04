@@ -6,6 +6,13 @@ from dataclasses import dataclass
 from pathlib import Path
 
 
+DATA_DIR = Path(__file__).resolve().parent / "data"
+SCENARIO_DIR = DATA_DIR / "scenarios"
+RECORDING_DIR = DATA_DIR / "recordings"
+CALIBRATION_DIR = DATA_DIR / "calibration"
+REPLAY_RECORD_DIR = DATA_DIR / "records"
+
+
 @dataclass(frozen=True)
 class Note:
     index: int
@@ -31,6 +38,7 @@ class Chart:
     velocity_tolerance: float  # 力度容差（校准区间）
     pad: PadSpec
     mapping: str = "hard"
+    pattern_length: int = 2    # 一个轻重循环的拍数（用于回指拍位）
 
     @property
     def beat(self) -> float:
@@ -39,6 +47,14 @@ class Chart:
     @property
     def duration(self) -> float:
         return self.notes[-1].time + 2 * self.beat
+
+    def beat_slot(self, note: Note) -> int:
+        """音符对应的绝对拍位序号（含入场拍）。"""
+        return int(round(note.time / self.beat))
+
+    def pattern_step(self, note: Note) -> int:
+        """音符在轻重循环内的位置（0 起）。"""
+        return note.index % self.pattern_length
 
 
 def load_scenario(path) -> tuple[Chart, dict]:
@@ -62,5 +78,6 @@ def load_scenario(path) -> tuple[Chart, dict]:
         velocity_tolerance=spec["velocity_tolerance"],
         pad=PadSpec(**spec["pad"]),
         mapping=spec.get("mapping", "hard"),
+        pattern_length=len(pattern),
     )
     return chart, spec

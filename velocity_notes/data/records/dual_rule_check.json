@@ -1,0 +1,329 @@
+{
+  "kind": "dual_rule_check",
+  "chart": "轻重交替·基础",
+  "common_sample": "轻重交替·基础（目标力度完美演奏，同一拍位）",
+  "rows": [
+    {
+      "index": 0,
+      "beat": 4,
+      "accent": "soft",
+      "time": 2.0,
+      "hard": {
+        "calibrated": 0.2992125984251969,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.3,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "soft",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 1,
+      "beat": 5,
+      "accent": "loud",
+      "time": 2.5,
+      "hard": {
+        "calibrated": 0.8503937007874016,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.85,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "loud",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 2,
+      "beat": 6,
+      "accent": "soft",
+      "time": 3.0,
+      "hard": {
+        "calibrated": 0.2992125984251969,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.3,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "soft",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 3,
+      "beat": 7,
+      "accent": "loud",
+      "time": 3.5,
+      "hard": {
+        "calibrated": 0.8503937007874016,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.85,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "loud",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 4,
+      "beat": 8,
+      "accent": "soft",
+      "time": 4.0,
+      "hard": {
+        "calibrated": 0.2992125984251969,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.3,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "soft",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 5,
+      "beat": 9,
+      "accent": "loud",
+      "time": 4.5,
+      "hard": {
+        "calibrated": 0.8503937007874016,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.85,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "loud",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 6,
+      "beat": 10,
+      "accent": "soft",
+      "time": 5.0,
+      "hard": {
+        "calibrated": 0.2992125984251969,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.3,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "soft",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 7,
+      "beat": 11,
+      "accent": "loud",
+      "time": 5.5,
+      "hard": {
+        "calibrated": 0.8503937007874016,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.85,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "loud",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 8,
+      "beat": 12,
+      "accent": "soft",
+      "time": 6.0,
+      "hard": {
+        "calibrated": 0.2992125984251969,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.3,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "soft",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 9,
+      "beat": 13,
+      "accent": "loud",
+      "time": 6.5,
+      "hard": {
+        "calibrated": 0.8503937007874016,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.85,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "loud",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 10,
+      "beat": 14,
+      "accent": "soft",
+      "time": 7.0,
+      "hard": {
+        "calibrated": 0.2992125984251969,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.3,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "soft",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 11,
+      "beat": 15,
+      "accent": "loud",
+      "time": 7.5,
+      "hard": {
+        "calibrated": 0.8503937007874016,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.85,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "loud",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 12,
+      "beat": 16,
+      "accent": "soft",
+      "time": 8.0,
+      "hard": {
+        "calibrated": 0.2992125984251969,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.3,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "soft",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 13,
+      "beat": 17,
+      "accent": "loud",
+      "time": 8.5,
+      "hard": {
+        "calibrated": 0.8503937007874016,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.85,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "loud",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 14,
+      "beat": 18,
+      "accent": "soft",
+      "time": 9.0,
+      "hard": {
+        "calibrated": 0.2992125984251969,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.3,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "soft",
+      "cue_matches_note": true,
+      "audio_wav": null
+    },
+    {
+      "index": 15,
+      "beat": 19,
+      "accent": "loud",
+      "time": 9.5,
+      "hard": {
+        "calibrated": 0.8503937007874016,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "quantile": {
+        "calibrated": 0.85,
+        "velocity_ok": true,
+        "timing_ok": true
+      },
+      "both_rules_pass": true,
+      "cue_category": "loud",
+      "cue_matches_note": true,
+      "audio_wav": null
+    }
+  ],
+  "all_both_rules_pass": true,
+  "all_cues_match_note": true
+}

@@ -1,0 +1,768 @@
+{
+  "kind": "velocity_notes_evidence_summary",
+  "histogram_pair_similarity": 0.95,
+  "naive_quantile_soft_false_reward_probe": {
+    "scheme": "quantile",
+    "heavy_total": 0,
+    "heavy_misses": 0,
+    "heavy_miss_rate": 0.0,
+    "soft_total": 40,
+    "soft_false_rewards": 14,
+    "soft_false_reward_rate": 0.35
+  },
+  "condition_choices": {
+    "common_alternating_healthy": {
+      "status": "selected",
+      "scheme": "linear",
+      "mapping": "hard",
+      "reason": "线性与分位曲线在留出样本上的重击漏判/轻击误奖均在预算内；优先选用固定物理阈值线性曲线（尺度可解释、不随样本偏倚变形），分位曲线保留供对照。",
+      "conditions": {
+        "condition": "common_alternating_healthy",
+        "pad": {
+          "name": "pad_A",
+          "sensitivity": 1.0,
+          "top_tier_missing": false,
+          "volume": 0.8
+        },
+        "hardware_calibration": null,
+        "quantile_sample_count": 40,
+        "eval_events": 5,
+        "held_out": true
+      },
+      "linear_audit": {
+        "scheme": "linear",
+        "heavy_total": 3,
+        "heavy_misses": 0,
+        "heavy_miss_rate": 0.0,
+        "soft_total": 2,
+        "soft_false_rewards": 0,
+        "soft_false_reward_rate": 0.0
+      },
+      "quantile_audit": {
+        "scheme": "quantile",
+        "heavy_total": 3,
+        "heavy_misses": 0,
+        "heavy_miss_rate": 0.0,
+        "soft_total": 2,
+        "soft_false_rewards": 0,
+        "soft_false_reward_rate": 0.0
+      },
+      "adequacy": {
+        "soft_count": 14,
+        "hard_count": 9,
+        "hardware_calibrated": false,
+        "min_soft": 6,
+        "min_hard": 6,
+        "missing": [],
+        "sufficient": true
+      },
+      "warnings": []
+    },
+    "new_narrow_pad_hw_cal": {
+      "status": "selected",
+      "scheme": "linear",
+      "mapping": "hardware_linear",
+      "reason": "线性与分位曲线在留出样本上的重击漏判/轻击误奖均在预算内；优先选用固定物理阈值线性曲线（尺度可解释、不随样本偏倚变形），分位曲线保留供对照。",
+      "conditions": {
+        "condition": "new_narrow_pad_hw_cal",
+        "pad": {
+          "name": "new_pad_narrow",
+          "sensitivity": 0.5,
+          "top_tier_missing": false,
+          "volume": 0.8
+        },
+        "hardware_calibration": {
+          "kind": "hardware_linear",
+          "full_scale_raw": 64,
+          "zero_raw": 0,
+          "device": "new_pad_narrow"
+        },
+        "quantile_sample_count": 40,
+        "eval_events": 5,
+        "held_out": true
+      },
+      "linear_audit": {
+        "scheme": "linear",
+        "heavy_total": 3,
+        "heavy_misses": 0,
+        "heavy_miss_rate": 0.0,
+        "soft_total": 2,
+        "soft_false_rewards": 0,
+        "soft_false_reward_rate": 0.0
+      },
+      "quantile_audit": {
+        "scheme": "quantile",
+        "heavy_total": 3,
+        "heavy_misses": 0,
+        "heavy_miss_rate": 0.0,
+        "soft_total": 2,
+        "soft_false_rewards": 0,
+        "soft_false_reward_rate": 0.0
+      },
+      "adequacy": {
+        "soft_count": 40,
+        "hard_count": 0,
+        "hardware_calibrated": true,
+        "min_soft": 6,
+        "min_hard": 6,
+        "missing": [],
+        "sufficient": true
+      },
+      "warnings": []
+    },
+    "old_pad_soft_only_no_cal": {
+      "status": "undecided",
+      "scheme": "undecided",
+      "mapping": null,
+      "reason": "校准样本不足（缺少 hard_supplement）：无标定记录须先完成独立重击补样（或补足弱音样本）再用于连击判定，当前保持未定。",
+      "conditions": {
+        "condition": "old_pad_soft_only_no_cal",
+        "pad": {
+          "name": "old_pad",
+          "sensitivity": 1.0,
+          "top_tier_missing": false,
+          "volume": 0.8
+        },
+        "hardware_calibration": null,
+        "quantile_sample_count": 40,
+        "eval_events": 5,
+        "held_out": true
+      },
+      "linear_audit": {
+        "scheme": "linear",
+        "heavy_total": 3,
+        "heavy_misses": 0,
+        "heavy_miss_rate": 0.0,
+        "soft_total": 2,
+        "soft_false_rewards": 0,
+        "soft_false_reward_rate": 0.0
+      },
+      "quantile_audit": {
+        "scheme": "quantile",
+        "heavy_total": 3,
+        "heavy_misses": 0,
+        "heavy_miss_rate": 0.0,
+        "soft_total": 2,
+        "soft_false_rewards": 2,
+        "soft_false_reward_rate": 1.0
+      },
+      "adequacy": {
+        "soft_count": 40,
+        "hard_count": 0,
+        "hardware_calibrated": false,
+        "min_soft": 6,
+        "min_hard": 6,
+        "missing": [
+          "hard_supplement"
+        ],
+        "sufficient": false
+      },
+      "warnings": []
+    },
+    "old_pad_after_hard_supplement": {
+      "status": "selected",
+      "scheme": "linear",
+      "mapping": "hard",
+      "reason": "线性与分位曲线在留出样本上的重击漏判/轻击误奖均在预算内；优先选用固定物理阈值线性曲线（尺度可解释、不随样本偏倚变形），分位曲线保留供对照。",
+      "conditions": {
+        "condition": "old_pad_after_hard_supplement",
+        "pad": {
+          "name": "old_pad",
+          "sensitivity": 1.0,
+          "top_tier_missing": false,
+          "volume": 0.8
+        },
+        "hardware_calibration": null,
+        "quantile_sample_count": 53,
+        "eval_events": 5,
+        "held_out": true
+      },
+      "linear_audit": {
+        "scheme": "linear",
+        "heavy_total": 3,
+        "heavy_misses": 0,
+        "heavy_miss_rate": 0.0,
+        "soft_total": 2,
+        "soft_false_rewards": 0,
+        "soft_false_reward_rate": 0.0
+      },
+      "quantile_audit": {
+        "scheme": "quantile",
+        "heavy_total": 3,
+        "heavy_misses": 0,
+        "heavy_miss_rate": 0.0,
+        "soft_total": 2,
+        "soft_false_rewards": 0,
+        "soft_false_reward_rate": 0.0
+      },
+      "adequacy": {
+        "soft_count": 40,
+        "hard_count": 13,
+        "hardware_calibrated": false,
+        "min_soft": 6,
+        "min_hard": 6,
+        "missing": [],
+        "sufficient": true
+      },
+      "warnings": []
+    },
+    "low_sensitivity_half_range_no_cal": {
+      "status": "selected",
+      "scheme": "quantile",
+      "mapping": "quantile",
+      "reason": "固定物理阈值线性曲线的重击漏判超出预算（设备量程被压缩或最高档缺失）；留出分位估计同时压住两类方向错误，据实测选定分位曲线。",
+      "conditions": {
+        "condition": "low_sensitivity_half_range_no_cal",
+        "pad": {
+          "name": "pad_A",
+          "sensitivity": 0.5,
+          "top_tier_missing": false,
+          "volume": 0.8
+        },
+        "hardware_calibration": null,
+        "quantile_sample_count": 40,
+        "eval_events": 5,
+        "held_out": true
+      },
+      "linear_audit": {
+        "scheme": "linear",
+        "heavy_total": 3,
+        "heavy_misses": 3,
+        "heavy_miss_rate": 1.0,
+        "soft_total": 2,
+        "soft_false_rewards": 0,
+        "soft_false_reward_rate": 0.0
+      },
+      "quantile_audit": {
+        "scheme": "quantile",
+        "heavy_total": 3,
+        "heavy_misses": 0,
+        "heavy_miss_rate": 0.0,
+        "soft_total": 2,
+        "soft_false_rewards": 0,
+        "soft_false_reward_rate": 0.0
+      },
+      "adequacy": {
+        "soft_count": 14,
+        "hard_count": 8,
+        "hardware_calibrated": false,
+        "min_soft": 6,
+        "min_hard": 6,
+        "missing": [],
+        "sufficient": true
+      },
+      "warnings": []
+    },
+    "top_tier_missing": {
+      "status": "selected",
+      "scheme": "quantile",
+      "mapping": "quantile",
+      "reason": "固定物理阈值线性曲线的重击漏判超出预算（设备量程被压缩或最高档缺失）；留出分位估计同时压住两类方向错误，据实测选定分位曲线。",
+      "conditions": {
+        "condition": "top_tier_missing",
+        "pad": {
+          "name": "pad_A",
+          "sensitivity": 1.0,
+          "top_tier_missing": true,
+          "volume": 0.8
+        },
+        "hardware_calibration": null,
+        "quantile_sample_count": 40,
+        "eval_events": 5,
+        "held_out": true
+      },
+      "linear_audit": {
+        "scheme": "linear",
+        "heavy_total": 3,
+        "heavy_misses": 3,
+        "heavy_miss_rate": 1.0,
+        "soft_total": 2,
+        "soft_false_rewards": 0,
+        "soft_false_reward_rate": 0.0
+      },
+      "quantile_audit": {
+        "scheme": "quantile",
+        "heavy_total": 3,
+        "heavy_misses": 0,
+        "heavy_miss_rate": 0.0,
+        "soft_total": 2,
+        "soft_false_rewards": 0,
+        "soft_false_reward_rate": 0.0
+      },
+      "adequacy": {
+        "soft_count": 9,
+        "hard_count": 19,
+        "hardware_calibrated": false,
+        "min_soft": 6,
+        "min_hard": 6,
+        "missing": [],
+        "sufficient": true
+      },
+      "warnings": []
+    },
+    "midswitch_weak_samples": {
+      "status": "undecided",
+      "scheme": "undecided",
+      "mapping": null,
+      "reason": "校准样本不足（缺少 soft_samples、hard_supplement）：无标定记录须先完成独立重击补样（或补足弱音样本）再用于连击判定，当前保持未定。",
+      "conditions": {
+        "condition": "midswitch_weak_samples",
+        "pad": {
+          "name": "transient_pad",
+          "sensitivity": 1.0,
+          "top_tier_missing": false,
+          "volume": 0.8
+        },
+        "hardware_calibration": null,
+        "quantile_sample_count": 3,
+        "eval_events": 5,
+        "held_out": true
+      },
+      "linear_audit": {
+        "scheme": "linear",
+        "heavy_total": 3,
+        "heavy_misses": 0,
+        "heavy_miss_rate": 0.0,
+        "soft_total": 2,
+        "soft_false_rewards": 0,
+        "soft_false_reward_rate": 0.0
+      },
+      "quantile_audit": {
+        "scheme": "quantile",
+        "heavy_total": 3,
+        "heavy_misses": 0,
+        "heavy_miss_rate": 0.0,
+        "soft_total": 2,
+        "soft_false_rewards": 2,
+        "soft_false_reward_rate": 1.0
+      },
+      "adequacy": {
+        "soft_count": 3,
+        "hard_count": 0,
+        "hardware_calibrated": false,
+        "min_soft": 6,
+        "min_hard": 6,
+        "missing": [
+          "soft_samples",
+          "hard_supplement"
+        ],
+        "sufficient": false
+      },
+      "warnings": []
+    }
+  },
+  "replay_summary": {
+    "healthy/hard": {
+      "timing_score": 16,
+      "velocity_score": 14,
+      "misses": [],
+      "first_divergence": 4
+    },
+    "healthy/quantile": {
+      "timing_score": 16,
+      "velocity_score": 14,
+      "misses": [],
+      "first_divergence": 4
+    },
+    "low_sensitivity_half/hard": {
+      "timing_score": 16,
+      "velocity_score": 8,
+      "misses": [],
+      "first_divergence": 1
+    },
+    "low_sensitivity_half/quantile": {
+      "timing_score": 16,
+      "velocity_score": 14,
+      "misses": [],
+      "first_divergence": 4
+    }
+  },
+  "replay_artifacts": [
+    "data/records/replay_healthy_hard.json",
+    "data/records/replay_healthy_quantile.json",
+    "data/records/replay_low_sensitivity_half_hard.json",
+    "data/records/replay_low_sensitivity_half_quantile.json"
+  ],
+  "dual_rule_check": {
+    "path": "data/records/dual_rule_check.json",
+    "all_both_rules_pass": true,
+    "all_cues_match_note": true,
+    "rows": [
+      {
+        "index": 0,
+        "beat": 4,
+        "accent": "soft",
+        "time": 2.0,
+        "hard": {
+          "calibrated": 0.2992125984251969,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.3,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "soft",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 1,
+        "beat": 5,
+        "accent": "loud",
+        "time": 2.5,
+        "hard": {
+          "calibrated": 0.8503937007874016,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.85,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "loud",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 2,
+        "beat": 6,
+        "accent": "soft",
+        "time": 3.0,
+        "hard": {
+          "calibrated": 0.2992125984251969,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.3,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "soft",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 3,
+        "beat": 7,
+        "accent": "loud",
+        "time": 3.5,
+        "hard": {
+          "calibrated": 0.8503937007874016,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.85,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "loud",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 4,
+        "beat": 8,
+        "accent": "soft",
+        "time": 4.0,
+        "hard": {
+          "calibrated": 0.2992125984251969,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.3,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "soft",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 5,
+        "beat": 9,
+        "accent": "loud",
+        "time": 4.5,
+        "hard": {
+          "calibrated": 0.8503937007874016,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.85,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "loud",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 6,
+        "beat": 10,
+        "accent": "soft",
+        "time": 5.0,
+        "hard": {
+          "calibrated": 0.2992125984251969,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.3,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "soft",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 7,
+        "beat": 11,
+        "accent": "loud",
+        "time": 5.5,
+        "hard": {
+          "calibrated": 0.8503937007874016,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.85,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "loud",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 8,
+        "beat": 12,
+        "accent": "soft",
+        "time": 6.0,
+        "hard": {
+          "calibrated": 0.2992125984251969,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.3,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "soft",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 9,
+        "beat": 13,
+        "accent": "loud",
+        "time": 6.5,
+        "hard": {
+          "calibrated": 0.8503937007874016,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.85,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "loud",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 10,
+        "beat": 14,
+        "accent": "soft",
+        "time": 7.0,
+        "hard": {
+          "calibrated": 0.2992125984251969,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.3,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "soft",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 11,
+        "beat": 15,
+        "accent": "loud",
+        "time": 7.5,
+        "hard": {
+          "calibrated": 0.8503937007874016,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.85,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "loud",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 12,
+        "beat": 16,
+        "accent": "soft",
+        "time": 8.0,
+        "hard": {
+          "calibrated": 0.2992125984251969,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.3,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "soft",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 13,
+        "beat": 17,
+        "accent": "loud",
+        "time": 8.5,
+        "hard": {
+          "calibrated": 0.8503937007874016,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.85,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "loud",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 14,
+        "beat": 18,
+        "accent": "soft",
+        "time": 9.0,
+        "hard": {
+          "calibrated": 0.2992125984251969,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.3,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "soft",
+        "cue_matches_note": true,
+        "audio_wav": null
+      },
+      {
+        "index": 15,
+        "beat": 19,
+        "accent": "loud",
+        "time": 9.5,
+        "hard": {
+          "calibrated": 0.8503937007874016,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "quantile": {
+          "calibrated": 0.85,
+          "velocity_ok": true,
+          "timing_ok": true
+        },
+        "both_rules_pass": true,
+        "cue_category": "loud",
+        "cue_matches_note": true,
+        "audio_wav": null
+      }
+    ]
+  },
+  "cue_samples": {
+    "soft": "/Users/kkcarrot/solo-project/5087/5087-01Gen-2/workspace/velocity_notes/data/records/cue_soft.wav",
+    "loud": "/Users/kkcarrot/solo-project/5087/5087-01Gen-2/workspace/velocity_notes/data/records/cue_loud.wav"
+  },
+  "separate_scoring_check": {
+    "case": "低灵敏度鼓垫只覆盖半量程（sensitivity=0.5，上限 raw=64）",
+    "same_hit_times": true,
+    "timing_score_hard": 16,
+    "timing_score_quantile": 16,
+    "timing_axis_invariant_to_curve": true,
+    "timing_all_correct": true,
+    "velocity_score_hard": 8,
+    "velocity_score_quantile": 14,
+    "velocity_axis_recovered_by_quantile": true,
+    "hard_curve_audit": {
+      "heavy_total": 8,
+      "heavy_velocity_misses": 8,
+      "heavy_miss_rate": 1.0,
+      "soft_total": 8,
+      "soft_false_rewards": 0,
+      "soft_false_reward_rate": 0.0,
+      "velocity_ok": 8
+    },
+    "quantile_curve_audit": {
+      "heavy_total": 8,
+      "heavy_velocity_misses": 1,
+      "heavy_miss_rate": 0.125,
+      "soft_total": 8,
+      "soft_false_rewards": 1,
+      "soft_false_reward_rate": 0.125,
+      "velocity_ok": 14
+    },
+    "residual_velocity_error_indexes_under_quantile": [
+      4,
+      9
+    ],
+    "residual_note": "分位恢复全部设备压缩导致的重音漏判后，仅剩记录中真实人为错击：#4 轻音强度 0.62（过重）、#9 重音强度 0.45（过轻）；散点保留这些分歧可回指拍位。",
+    "requirement": "时间正确和力度正确分别计分",
+    "requirement_met": true
+  },
+  "default_strategy": {
+    "for_common_sample": "alternating_basic（轻重交替共同样本，健康鼓垫）",
+    "default_curve": "linear",
+    "basis": "线性与分位曲线在留出样本上的重击漏判/轻击误奖均在预算内；优先选用固定物理阈值线性曲线（尺度可解释、不随样本偏倚变形），分位曲线保留供对照。",
+    "hardware_calibrated_narrow_pad": "HardwareLinearMapping(full_scale_raw=64)",
+    "switch_to_quantile_when": [
+      "无硬件标定且线性曲线重击漏判超预算（低灵敏度只覆盖半量程）",
+      "鼓垫缺失最高一档导致原始码顶格饱和"
+    ],
+    "stay_undecided_when": [
+      "只有故意轻打的直方图、缺少独立重击补样",
+      "演奏途中换设备后弱音样本不足"
+    ],
+    "keep_other_scheme": "quantile（演奏台选择器与散点叠加中保留对照）"
+  }
+}
